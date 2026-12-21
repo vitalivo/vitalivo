@@ -8,4 +8,4 @@ I work across Python, TypeScript and JavaScript, from backend services and React
 
 Open to paid projects and remote roles worldwide.
 
-[Portfolio](https://vitalivo.dev/) · [LinkedIn](https://www.linkedin.com/in/vitaliy-voloshyn/) · [Email](mailto:vitalivo@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vitaliy-voloshyn/) · [Email](mailto:vitalivo@gmail.com)
